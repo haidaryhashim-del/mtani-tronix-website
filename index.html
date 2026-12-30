@@ -1,0 +1,1077 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Shop electronics, smart TVs, home appliances, speakers and phone accessories at MTANI TRONIX Tanzania.">
+<title>MTANI TRONIX | Discover Better Living</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --ink: #111827;
+  --navy: #102b50;
+  --blue: #1769aa;
+  --red: #dc3545;
+  --gold: #e9b949;
+  --green: #168653;
+  --muted: #747e8e;
+  --line: #e9edf2;
+  --surface: #f6f8fb;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #fff;
+  color: var(--ink);
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; }
+
+.container {
+  width: min(1240px, 92%);
+  margin: auto;
+}
+
+/* TOP BAR */
+
+.topbar {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 9px 12px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.topbar span { color: #f6ca65; }
+
+/* HEADER */
+
+.header {
+  background: white;
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 200;
+}
+
+.header-main {
+  min-height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.brand {
+  font-family: Manrope, sans-serif;
+  font-weight: 800;
+  font-size: 25px;
+  letter-spacing: -1.5px;
+  white-space: nowrap;
+  color: var(--navy);
+}
+
+.brand span { color: var(--red); }
+
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.desktop-nav > a,
+.shop-menu > button {
+  border: 0;
+  background: none;
+  color: #26354a;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.desktop-nav > a:hover,
+.shop-menu > button:hover { color: var(--blue); }
+
+.shop-menu {
+  position: relative;
+  padding: 25px 0;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 70px;
+  left: -20px;
+  width: 240px;
+  background: white;
+  padding: 15px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 15px 35px #00000012;
+}
+
+.shop-menu:hover .dropdown,
+.shop-menu:focus-within .dropdown { display: block; }
+
+.dropdown a {
+  display: block;
+  padding: 12px;
+  font-size: 13px;
+  border-radius: 5px;
+}
+
+.dropdown a:hover { background: var(--surface); }
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon-btn {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-size: 20px;
+  color: var(--navy);
+}
+
+.menu-btn { display: none; }
+
+.mobile-panel {
+  display: none;
+  position: absolute;
+  top: 84px;
+  left: 0;
+  right: 0;
+  background: white;
+  border-bottom: 1px solid var(--line);
+  padding: 20px 5%;
+  box-shadow: 0 15px 30px #00000010;
+}
+
+.mobile-panel.open { display: block; }
+
+.mobile-panel a {
+  display: block;
+  padding: 13px 5px;
+  border-bottom: 1px solid var(--line);
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 13px;
+}
+
+/* SEARCH */
+
+.search-wrap {
+  display: none;
+  padding: 15px 0;
+  border-top: 1px solid var(--line);
+}
+
+.search-wrap.open { display: block; }
+
+.search-wrap input {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 14px;
+  outline: none;
+}
+
+.search-wrap input:focus { border-color: var(--blue); }
+
+/* HERO */
+
+.hero {
+  padding: 65px 0;
+  overflow: hidden;
+}
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.hero-kicker {
+  color: var(--red);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  color: var(--navy);
+  font-family: Manrope, sans-serif;
+  font-size: clamp(38px, 5.5vw, 64px);
+  line-height: 1.12;
+  letter-spacing: -3px;
+  margin-bottom: 20px;
+}
+
+.hero h1 span { color: var(--blue); }
+
+.hero-copy {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 470px;
+  margin-bottom: 28px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  padding: 14px 22px;
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  border-radius: 5px;
+  transition: .2s;
+}
+
+.btn:hover { transform: translateY(-3px); }
+
+.btn-dark { background: var(--navy); color: white; }
+.btn-light { border: 1px solid var(--navy); color: var(--navy); }
+
+.hero-art {
+  min-height: 410px;
+  border-radius: 15px;
+  background: linear-gradient(135deg,#edf4fc,#fafcff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-art::before {
+  content: "";
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: #d8e8fa;
+}
+
+.hero-art img {
+  position: relative;
+  z-index: 1;
+  width: 88%;
+  height: 330px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.hero-stamp {
+  position: absolute;
+  z-index: 2;
+  bottom: 20px;
+  left: 20px;
+  background: white;
+  border-radius: 6px;
+  padding: 12px 17px;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+/* TRUST STRIP */
+
+.trust {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 23px 0;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  text-align: center;
+  gap: 15px;
+}
+
+.trust-item {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.trust-item span {
+  color: var(--blue);
+  margin-right: 7px;
+  font-size: 17px;
+}
+
+/* SECTIONS */
+
+.section { padding: 75px 0; }
+
+.heading {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.heading small {
+  color: var(--red);
+  letter-spacing: 2px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.heading h2 {
+  color: var(--navy);
+  font-family: Manrope, sans-serif;
+  font-size: 32px;
+  letter-spacing: -1px;
+  margin: 8px 0;
+}
+
+.heading p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* CATEGORY */
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 17px;
+}
+
+.category-card {
+  border: 1px solid var(--line);
+  padding: 28px 12px;
+  border-radius: 8px;
+  text-align: center;
+  transition: .2s;
+}
+
+.category-card:hover {
+  border-color: var(--blue);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px #00000008;
+}
+
+.category-card .emoji {
+  font-size: 39px;
+  margin-bottom: 12px;
+}
+
+.category-card h3 {
+  color: var(--navy);
+  font-size: 13px;
+}
+
+/* PRODUCTS */
+
+.product-toolbar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.filter {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 10px 17px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--navy);
+  cursor: pointer;
+}
+
+.filter.active,
+.filter:hover {
+  background: var(--navy);
+  color: white;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.product-card {
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  overflow: hidden;
+  background: white;
+  transition: .25s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px #102b5012;
+}
+
+.product-image {
+  height: 215px;
+  background: #f5f7fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.product-image img {
+  width: 85%;
+  height: 185px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.product-badge {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  background: var(--navy);
+  color: white;
+  padding: 5px 10px;
+  font-size: 9px;
+  font-weight: 800;
+  border-radius: 3px;
+}
+
+.product-details { padding: 19px; }
+
+.product-details h3 {
+  color: var(--navy);
+  font-size: 15px;
+  margin-bottom: 7px;
+}
+
+.product-details p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.price {
+  color: var(--blue);
+  font-size: 19px;
+  font-weight: 800;
+  margin: 15px 0;
+}
+
+.order-btn {
+  display: block;
+  background: var(--green);
+  color: white;
+  padding: 12px;
+  text-align: center;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.no-results {
+  display: none;
+  text-align: center;
+  padding: 30px;
+  color: var(--muted);
+}
+
+/* PROMOTION */
+
+.promo {
+  background: var(--navy);
+  color: white;
+  padding: 55px 20px;
+  text-align: center;
+}
+
+.promo h2 {
+  font-family: Manrope,sans-serif;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.promo p {
+  color: #d5deeb;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.promo .btn { background: var(--gold); color: var(--navy); }
+
+/* ABOUT */
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-photo {
+  min-height: 300px;
+  border-radius: 10px;
+  background: #f2f6fb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 110px;
+}
+
+.about-text h2 {
+  font-family: Manrope,sans-serif;
+  color: var(--navy);
+  font-size: 34px;
+  line-height: 1.2;
+  margin: 12px 0;
+}
+
+.about-text p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.slogan {
+  color: var(--red);
+  font-weight: 800;
+}
+
+/* CONTACT */
+
+.contact-section { background: #f6f8fb; }
+
+.contact-card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+.contact-card h2 {
+  color: var(--navy);
+  font-family: Manrope,sans-serif;
+  font-size: 31px;
+  margin: 10px 0;
+}
+
+.contact-card p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 23px;
+  margin-top: 25px;
+}
+
+.socials a {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* FOOTER */
+
+footer {
+  background: #0b203d;
+  color: white;
+  padding: 48px 0 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 35px;
+}
+
+.footer-brand {
+  font-family: Manrope,sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.footer-brand span { color: #f06b75; }
+
+footer h3 { font-size: 13px; margin-bottom: 14px; }
+
+footer p, footer a {
+  color: #b9c7d9;
+  display: block;
+  font-size: 12px;
+  margin-bottom: 9px;
+}
+
+footer a:hover { color: white; }
+
+.copyright {
+  border-top: 1px solid #ffffff20;
+  text-align: center;
+  padding-top: 20px;
+  color: #b9c7d9;
+  font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+  .desktop-nav { display: none; }
+  .menu-btn { display: block; }
+  .hero-layout,.about-layout { grid-template-columns:1fr; }
+  .hero-art { min-height: 320px; }
+  .category-grid { grid-template-columns:repeat(2,1fr); }
+  .product-grid { grid-template-columns:repeat(2,1fr); }
+}
+
+@media(max-width:550px) {
+  .header-main { min-height:70px; }
+  .brand { font-size:21px; }
+  .hero { padding:45px 0; }
+  .hero h1 { letter-spacing:-2px; }
+  .hero-art { min-height:260px; }
+  .hero-art img { height:220px; }
+  .product-grid { grid-template-columns:1fr; }
+  .footer-grid { grid-template-columns:1fr; gap:20px; }
+  .trust-grid { grid-template-columns:1fr; gap:12px; }
+  .section { padding:55px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <span>WELCOME TO MTANI TRONIX</span> |
+  YOUR ELECTRONICS SHOPPING DESTINATION
+</div>
+
+<header class="header">
+  <div class="container header-main">
+
+    <a href="#home" class="brand">MTANI <span>TRONIX.</span></a>
+
+    <nav class="desktop-nav">
+      <a href="#home">HOME</a>
+
+      <div class="shop-menu">
+        <button type="button">SHOP ▾</button>
+        <div class="dropdown">
+          <a href="#products">All Products</a>
+          <a href="#categories">Home Appliances</a>
+          <a href="#categories">Smart TVs</a>
+          <a href="#categories">Audio & Home Theatre</a>
+          <a href="#categories">Phone Accessories</a>
+        </div>
+      </div>
+
+      <a href="#categories">CATEGORIES</a>
+      <a href="#about">ABOUT US</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+      <a class="icon-btn" href="#products" aria-label="Shopping">♧</a>
+      <button class="icon-btn menu-btn" id="menuToggle" aria-label="Menu">☰</button>
+    </div>
+
+  </div>
+
+  <div class="container search-wrap" id="searchWrap">
+    <input type="search" id="searchInput"
+      placeholder="Search speakers, blenders, TVs and accessories...">
+  </div>
+
+  <nav class="mobile-panel" id="mobilePanel">
+    <a href="#home">HOME</a>
+    <a href="#products">ALL PRODUCTS</a>
+    <a href="#categories">HOME APPLIANCES</a>
+    <a href="#categories">SMART TVs</a>
+    <a href="#categories">AUDIO & HOME THEATRE</a>
+    <a href="#categories">PHONE ACCESSORIES</a>
+    <a href="#about">ABOUT US</a>
+    <a href="#contact">CONTACT US</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="container hero-layout">
+
+    <div>
+      <div class="hero-kicker">DISCOVER • EXPERIENCE • ENJOY</div>
+
+      <h1>Technology That Makes Life <span>Better.</span></h1>
+
+      <p class="hero-copy">
+        Explore quality electronics, modern home appliances
+        and entertainment solutions with MTANI TRONIX.
+        Your trusted destination for smarter living.
+      </p>
+
+      <div class="actions">
+        <a href="#products" class="btn btn-dark">EXPLORE COLLECTION →</a>
+        <a href="https://wa.me/255693132937"
+           class="btn btn-light">CONTACT OUR TEAM</a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=900&q=85"
+           alt="Modern television entertainment">
+      <div class="hero-stamp">ELEVATE YOUR EVERYDAY</div>
+    </div>
+
+  </div>
+</section>
+
+<div class="trust">
+  <div class="container trust-grid">
+    <div class="trust-item"><span>✓</span> QUALITY PRODUCTS</div>
+    <div class="trust-item"><span>✓</span> CONVENIENT WHATSAPP ORDERS</div>
+    <div class="trust-item"><span>✓</span> FLEXIBLE PAYMENT OPTIONS</div>
+  </div>
+</div>
+
+<section class="section" id="categories">
+  <div class="container">
+
+    <div class="heading">
+      <small>EXPLORE OUR WORLD</small>
+      <h2>Shop By Category</h2>
+      <p>Find the right technology for your home and lifestyle.</p>
+    </div>
+
+    <div class="category-grid">
+      <a class="category-card" href="#products">
+        <div class="emoji">🏠</div>
+        <h3>Home Appliances</h3>
+      </a>
+      <a class="category-card" href="#products">
+        <div class="emoji">📺</div>
+        <h3>Smart TVs</h3>
+      </a>
+      <a class="category-card" href="#products">
+        <div class="emoji">🔊</div>
+        <h3>Audio & Home Theatre</h3>
+      </a>
+      <a class="category-card" href="#products">
+        <div class="emoji">📱</div>
+        <h3>Phone Accessories</h3>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" id="products">
+  <div class="container">
+
+    <div class="heading">
+      <small>CURATED FOR YOU</small>
+      <h2>Featured Collection</h2>
+      <p>Discover selected products from MTANI TRONIX.</p>
+    </div>
+
+    <div class="product-toolbar">
+      <button class="filter active" data-filter="all">ALL PRODUCTS</button>
+      <button class="filter" data-filter="audio">AUDIO</button>
+      <button class="filter" data-filter="appliance">APPLIANCES</button>
+      <button class="filter" data-filter="tv">SMART TVS</button>
+      <button class="filter" data-filter="accessories">ACCESSORIES</button>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+
+      <article class="product-card" data-category="audio">
+        <div class="product-image">
+          <span class="product-badge">FEATURED</span>
+          <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=600&q=85"
+               alt="Speaker">
+        </div>
+        <div class="product-details">
+          <h3>SolarMax SP-858 Speaker</h3>
+          <p>Bring powerful entertainment into your space.</p>
+          <div class="price">TSh 120,000</div>
+          <a class="order-btn"
+             href="https://wa.me/255693132937?text=Hello%20MTANI%20TRONIX%2C%20I%20want%20to%20order%20SolarMax%20SP-858%20Speaker">
+             ORDER VIA WHATSAPP
+          </a>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="appliance">
+        <div class="product-image">
+          <span class="product-badge">FEATURED</span>
+          <img src="https://images.unsplash.com/photo-1570222094114-d054a817e56b?auto=format&fit=crop&w=600&q=85"
+               alt="Kitchen blender">
+        </div>
+        <div class="product-details">
+          <h3>Silver Crest Blender</h3>
+          <p>A convenient addition to your modern kitchen.</p>
+          <div class="price">TSh 45,000</div>
+          <a class="order-btn"
+             href="https://wa.me/255693132937?text=Hello%20MTANI%20TRONIX%2C%20I%20want%20to%20order%20Silver%20Crest%20Blender">
+             ORDER VIA WHATSAPP
+          </a>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="tv">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=600&q=85"
+               alt="Smart television">
+        </div>
+        <div class="product-details">
+          <h3>Smart TVs</h3>
+          <p>Upgrade your home entertainment experience.</p>
+          <div class="price">Ask for Price</div>
+          <a class="order-btn"
+             href="https://wa.me/255693132937?text=Hello%20MTANI%20TRONIX%2C%20I%20am%20interested%20in%20Smart%20TVs">
+             ENQUIRE NOW
+          </a>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="accessories">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=85"
+               alt="Headphones">
+        </div>
+        <div class="product-details">
+          <h3>Phone & Audio Accessories</h3>
+          <p>Explore accessories for everyday convenience.</p>
+          <div class="price">Ask for Price</div>
+          <a class="order-btn"
+             href="https://wa.me/255693132937?text=Hello%20MTANI%20TRONIX%2C%20I%20am%20interested%20in%20accessories">
+             ENQUIRE NOW
+          </a>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="audio">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=600&q=85"
+               alt="Audio entertainment system">
+        </div>
+        <div class="product-details">
+          <h3>Home Theatre Systems</h3>
+          <p>Enjoy an immersive home entertainment experience.</p>
+          <div class="price">Ask for Price</div>
+          <a class="order-btn"
+             href="https://wa.me/255693132937?text=Hello%20MTANI%20TRONIX%2C%20I%20am%20interested%20in%20Home%20Theatre">
+             ENQUIRE NOW
+          </a>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="appliance">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=600&q=85"
+               alt="Modern kitchen appliances">
+        </div>
+        <div class="product-details">
+          <h3>More Home Appliances</h3>
+          <p>Discover more convenient home solutions.</p>
+          <div class="price">Ask for Price</div>
+          <a class="order-btn"
+             href="https://wa.me/255693132937?text=Hello%20MTANI%20TRONIX%2C%20show%20me%20your%20home%20appliances">
+             EXPLORE MORE
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="no-results" id="noResults">No matching products found.</p>
+
+  </div>
+</section>
+
+<section class="promo">
+  <div class="container">
+    <h2>Shop Smart. Pay Your Way.</h2>
+    <p>LIPA KIDOGO KIDOGO (KWA KUBANDIKA) AU KWA CASH.</p>
+    <a href="https://wa.me/255693132937?text=Hello%20MTANI%20TRONIX%2C%20I%20want%20to%20ask%20about%20payment%20options"
+       class="btn">DISCOVER PAYMENT OPTIONS</a>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container about-layout">
+
+    <div class="about-photo">🏬</div>
+
+    <div class="about-text">
+      <div class="hero-kicker">ABOUT OUR COMPANY</div>
+      <h2>Welcome To A Smarter Shopping Experience.</h2>
+
+      <p>
+        MTANI TRONIX sells and distributes electronic
+        equipment, home appliances, Smart TVs, Home Theatre
+        systems and phone accessories.
+      </p>
+
+      <p>
+        Our mission is to make electronics shopping
+        convenient and accessible through quality products,
+        personal customer service and flexible payment options.
+      </p>
+
+      <div class="slogan">MTANI TRONIX ndio Rafiki wa Pesa Yako!</div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="contact-card">
+
+      <div class="hero-kicker">LET'S CONNECT</div>
+      <h2>We're Ready To Assist You.</h2>
+      <p>Questions, product enquiries or orders? Our team is ready to hear from you.</p>
+
+      <a class="btn btn-dark" href="https://wa.me/255693132937">
+        CHAT WITH US ON WHATSAPP →
+      </a>
+
+      <div class="socials">
+        <a href="https://www.facebook.com/mtanitronix">FACEBOOK</a>
+        <a href="https://www.instagram.com/mtanitronix/">INSTAGRAM</a>
+        <a href="https://www.tiktok.com/@mtani_electronics">TIKTOK</a>
+      </div>
+
+      <p style="margin-top:20px">+255 693 132 937</p>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">MTANI <span>TRONIX.</span></div>
+        <p>Your electronics shopping destination.</p>
+        <p>MTANI TRONIX ndio Rafiki wa Pesa Yako!</p>
+      </div>
+
+      <div>
+        <h3>EXPLORE</h3>
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Products</a>
+        <a href="#about">About Us</a>
+      </div>
+
+      <div>
+        <h3>CONNECT</h3>
+        <a href="https://wa.me/255693132937">WhatsApp</a>
+        <a href="https://www.facebook.com/mtanitronix">Facebook</a>
+        <a href="https://www.instagram.com/mtanitronix/">Instagram</a>
+        <a href="https://www.tiktok.com/@mtani_electronics">TikTok</a>
+      </div>
+    </div>
+
+    <div class="copyright">
+      © 2026 MTANI TRONIX. All Rights Reserved. | Karibuni saana!
+    </div>
+
+  </div>
+</footer>
+
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const mobilePanel = document.getElementById("mobilePanel");
+
+menuToggle.addEventListener("click", () => {
+  mobilePanel.classList.toggle("open");
+  menuToggle.textContent =
+    mobilePanel.classList.contains("open") ? "✕" : "☰";
+});
+
+mobilePanel.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    mobilePanel.classList.remove("open");
+    menuToggle.textContent = "☰";
+  });
+});
+
+const searchToggle = document.getElementById("searchToggle");
+const searchWrap = document.getElementById("searchWrap");
+const searchInput = document.getElementById("searchInput");
+
+searchToggle.addEventListener("click", () => {
+  searchWrap.classList.toggle("open");
+  if (searchWrap.classList.contains("open")) {
+    searchInput.focus();
+  }
+});
+
+const filters = document.querySelectorAll(".filter");
+const cards = document.querySelectorAll(".product-card");
+const noResults = document.getElementById("noResults");
+
+function filterProducts() {
+  const query = searchInput.value.toLowerCase().trim();
+  const activeFilter = document.querySelector(".filter.active").dataset.filter;
+  let visible = 0;
+
+  cards.forEach(card => {
+    const matchesText = card.textContent.toLowerCase().includes(query);
+    const matchesCategory =
+      activeFilter === "all" ||
+      card.dataset.category === activeFilter;
+
+    const show = matchesText && matchesCategory;
+    card.style.display = show ? "" : "none";
+    if (show) visible++;
+  });
+
+  noResults.style.display = visible ? "none" : "block";
+}
+
+filters.forEach(button => {
+  button.addEventListener("click", () => {
+    filters.forEach(item => item.classList.remove("active"));
+    button.classList.add("active");
+    filterProducts();
+  });
+});
+
+searchInput.addEventListener("input", filterProducts);
+</script>
+
+</body>
+</html>
